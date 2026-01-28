@@ -1,0 +1,7 @@
+{
+  "name": "Cimed Cuida AI",
+  "description": "IA de orientação em saúde básica para democratizar o acesso à informação confiável.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
